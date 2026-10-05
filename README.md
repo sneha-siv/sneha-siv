@@ -46,7 +46,7 @@ I believe in quiet confidence, ethical defense, and living a life rooted in purp
 
 ## 📫 Let's Connect
 - 💼 [LinkedIn](https://www.linkedin.com/in/sneha-sivaram-2978b61b8)
-- 📧 Email: snehasivaram1968@gmail.com
+- 📧 Email: snehasivaram13@gmail.com
 
 ---
 
