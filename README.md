@@ -28,7 +28,7 @@ I believe in quiet confidence, ethical defense, and living a life rooted in purp
 - **Cloud Hardening & Secure WordPress on AWS EC2** *(college lab project)*  
 - **Forensic Android App Analysis** *(academic case study project)*
 
-✍️ **Writings (archived but not forgotten):**
+✍️ **Writings:**
 - **Breaking Passwords with Hashcat:** A deep dive into hash cracking techniques  
 - **Windows Post-Exploitation with Evil-WinRM:** Practical scenarios and privilege escalation methods  
 
